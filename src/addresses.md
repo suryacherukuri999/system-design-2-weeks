@@ -5,10 +5,10 @@ words: ip address ipv4 ipv6 port socket nat private public subnet vpc packet rou
 When you send a parcel, you write two things on it: the address of the house, and the name on the door. In a network it is the same. The **IP address** finds the machine. The **port** finds the program on that machine.
 
 ::flow The IP address is the house, the port is the door
-Request to 93.184.216.34, port 443:t@0,1
+To 93.184.216.34, port 443:t@0,1
 Machine 93.184.216.34:hl@1,1
 Web server on 443:s@2,0 | Database on 5432:db@2,1 | Remote login on 22:s@2,2
-Request to 93.184.216.34, port 443 > Machine 93.184.216.34
+To 93.184.216.34, port 443 > Machine 93.184.216.34
 Machine 93.184.216.34 => Web server on 443: door 443
 Machine 93.184.216.34 -- Database on 5432
 Machine 93.184.216.34 -- Remote login on 22
