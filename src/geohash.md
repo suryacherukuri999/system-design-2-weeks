@@ -172,6 +172,14 @@ Measure and sort > Phone: 20 nearest
 
 You find geohash in many tools. Redis turns each place into such a number, looks into the nine boxes and measures the distance for you, with one command.
 
+## The official words
+| They say | It means |
+| **Prefix** | The first signs. Same beginning, same area |
+| **Precision** | How many signs, so how small the square |
+| **Boundary problem** | Two houses side by side with quite different names |
+| **Neighbour cells** | The 8 squares around |
+| **GEOADD, GEOSEARCH** | The two commands in Redis |
+
 !! Geohash turns two numbers into one word. The same beginning means the same box, so a normal index can find it.
 !! 5 letters are about 5 km, 6 letters are about 1 km.
 !! Two neighbours can have different words when a border runs between them. So I always ask the eight boxes around, too.

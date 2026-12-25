@@ -105,6 +105,14 @@ follows > photos: newest?
 photos > File storage: files
 ::
 
+## The official words
+| They say | It means |
+| **Entity** | A thing you keep facts about |
+| **Primary key, foreign key** | The number of the row, and the number of a row in another table |
+| **One to many, many to many** | One person has many orders, and many students have many courses |
+| **Normalization, denormalization** | Each fact once, or again on purpose |
+| **Schema** | The plan of the tables |
+
 !! I find the things, link them, then write down the questions of the screens, and only then I choose keys and indexes.
 !! A pair such as "Ben likes photo 51" gets a unique rule, so a double press does no harm.
 !! I copy a fact only if it is read much more often than it changes, and one place stays the original.

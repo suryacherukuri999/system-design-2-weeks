@@ -24,15 +24,15 @@ cols: The question | The lesson
 ## The three hours of today
 ::plan Today's timetable
 read | day-8 | This plan and questions about days 1 to 7 | 10 | first
-read | chat-lines | An open line to every phone | 15 | first
-read | chat-delivery | One tick, two ticks | 13 | first
+read | chat-lines | An open line to every phone | 16 | first
+read | chat-delivery | One tick, two ticks | 14 | first
 break | | Stand up, drink some water | 5
 read | chat-store | Where the messages live | 15 | first
-read | chat-groups | Groups and channels | 13
+read | chat-groups | Groups and channels | 14
 read | presence | Who is online, and who is typing | 13
 break | | A short walk through the flat | 5
 do | try-chat | Your turn: design WhatsApp | 35 | first
-read | solve-chat | Solution: WhatsApp | 15 | first
+read | solve-chat | Solution: WhatsApp | 16 | first
 break | | Eat something small | 5
 read | live-comments | Live comments, designed together | 14
 say | review-8 | Day 8 out loud | 21 | first

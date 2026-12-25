@@ -111,6 +111,12 @@ Go back slowly | Its data and caches must first catch up
 
 Being ready for such a day is called **disaster recovery**. There must also be room for it. With three regions each one may be only two thirds full, as with the three servers of the last lesson. Then the most important sentence: **practise it.** Switch over on a quiet morning, every three months. A plan that nobody has ever tried has surprises in it.
 
+## The official words
+| They say | It means |
+| **Active passive, active active** | One region waits, or all of them work |
+| **Data residency (GDPR)** | People's data stays where the law wants it |
+| **Conflict resolution** | What to do when both regions changed it |
+
 !! App servers are easy to run everywhere. The data is hard, because waiting for a far copy costs 100 ms and more for each write.
 !! I give each person a home region for writing. So there are no conflicts, and the others keep copies for reading.
 !! I decide for each kind of data, and I practise the change to another region.

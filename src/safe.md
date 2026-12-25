@@ -92,6 +92,13 @@ cols: Layer | What you say
 {plain} **Afterwards** | "We write down who did what"
 ::
 
+## The official words
+| They say | It means |
+| **Authentication, authorization** | Who are you, and what may you do |
+| **JWT, OAuth 2.0** | The signed badge, and letting an app act for you |
+| **Defense in depth** | Several walls, one behind the other |
+| **Audit log** | Who did what and when |
+
 !! Being logged in is not enough. Each request is checked: may this person touch this very thing?
 !! Text of a user never becomes a command. I use prepared statements, and I show text only as text.
 !! Several walls, few rights and a private network. So one mistake does not open everything.

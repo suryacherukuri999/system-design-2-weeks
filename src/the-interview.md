@@ -114,6 +114,14 @@ row Out: comments:dim, videos:dim, shopping list:dim
 
 You do not have to learn finished designs by heart. You need one way that always works, and the parts. Both are in this course.
 
+## The official words
+| They say | It means |
+| **Clarifying question** | Asked at the start, to know what is really wanted |
+| **Scope** | What you build today, and what you leave out |
+| **Trade off** | What you win and what you pay for it |
+| **Deep dive** | One part, looked at closely |
+| **Rubric** | The list by which you are judged |
+
 !! Before I draw, may I check what is in and what is out?
 !! I start with something simple that works, and then I go to the places where it breaks first.
 !! I chose A and not B, because here X matters more. The price is Y, and that is all right for this product.

@@ -152,6 +152,12 @@ cols: What happens | What we do
 ## 6. Finish
 Three sentences: "The weakest point is a document with very many writers, so I limit them to 100. I watch how long a change needs from one screen to the other. With more time I would talk about comments, rights and pictures inside the text."
 
+## The official words
+| They say | It means |
+| **Operation log, snapshot** | All the changes, and the text at one moment |
+| **Presence (cursor)** | Where the others are in the text |
+| **Offline editing** | Changes wait on the device and are sent later |
+
 !! Everybody types on their own screen at once and sends only the change. One server per document puts all changes into one order.
 !! OT corrects the place when something has happened in between. A CRDT gives each letter a name instead.
 !! I store changes in a diary and now and then a snapshot. So old versions come for nothing.

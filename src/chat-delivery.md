@@ -130,6 +130,13 @@ cols: What breaks | What saves us
 
 > note: Two devices, two bookmarks|Ben also has a laptop. Each device has its own line and its own bookmark. So each one gets everything, at its own time.
 
+## The official words
+| They say | It means |
+| **Client generated ID** | The phone gives the number, so a repeated message is noticed |
+| **Acknowledgement (ack)** | "I have it" |
+| **Offline inbox** | What waits for a phone that was off |
+| **At least once** | It may come twice, and the copy is dropped |
+
 !! First I save, then I send the tick, then I deliver. A tick is a promise.
 !! Each chat has its own counter. So the order is the same on every phone, and I do not trust any clock.
 !! After every break the phone says its last number and gets everything after it. One cure for all kinds of trouble.

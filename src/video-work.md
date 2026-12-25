@@ -114,6 +114,12 @@ cols: The video | Sizes | Where
 {ip} Hardly anybody watches it | Two or three. More, if it becomes popular | The cheap, slow storage
 ::
 
+## The official words
+| They say | It means |
+| **Bitrate ladder** | The list of qualities |
+| **Codec (H.264, HEVC, AV1)** | How the picture is packed |
+| **DAG** | The plan of steps without a circle |
+
 !! I cut the video into pieces of 6 seconds and make each piece in several sizes, side by side on many workers.
 !! After a crash only one small piece is done again. Its file has a fixed name, so doing it twice is no harm.
 !! The small size is ready first, so that people can watch after a minute.

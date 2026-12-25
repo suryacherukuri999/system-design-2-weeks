@@ -131,6 +131,12 @@ Report database > Reports: columns
 
 Such a second database for reports is called a **data warehouse**.
 
+## The official words
+| They say | It means |
+| **WAL (write ahead log)** | The notebook that is written first |
+| **Memtable, SSTable** | The sorted list in memory, and the sorted file on the disk |
+| **Compaction, tombstone** | Merging files, and a note "deleted" |
+
 !! A B-tree changes pages in place and is good at reading. An LSM tree only adds, is good at writing, and tidies up later.
 !! For reports I take a column store. It reads only the columns it needs, and they pack very well.
 !! I never run heavy reports on the database of the shop. The changes flow into a second system.

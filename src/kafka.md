@@ -102,6 +102,13 @@ cols: | Queue (RabbitMQ, SQS) | Kafka
 
 **How many partitions?** You expect 100 MB per second, and one reader manages 10 MB per second. So you need at least 10. Take 20.
 
+## The official words
+| They say | It means |
+| **Consumer group, rebalance** | Readers who share the work, and sharing it anew |
+| **ISR (in sync replicas), acks=all** | The copies that are up to date, and waiting for all of them |
+| **Retention** | How long messages are kept, read or not |
+| **Commit** | Noting how far you have read |
+
 !! Kafka is a log. Messages stay, and each group has its own bookmark, so many readers can use the same stream.
 !! The key decides the partition, and there is order only inside a partition. So the number of the order is a good key.
 !! The number of partitions is the largest number of workers in a group. I watch the lag.

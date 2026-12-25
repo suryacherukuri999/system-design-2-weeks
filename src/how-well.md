@@ -127,6 +127,11 @@ How fresh | "A new post may appear some seconds late for others"
 
 Do not list ten words such as "scalable, reliable, secure". Choose the three that matter for **this** product, and give each a number.
 
+## The official words
+| They say | It means |
+| **p50, p95, p99** | Half, 95 of 100 or 99 of 100 are quicker than this |
+| **SLI, SLO, SLA** | What is measured, the goal, and the promise with a price |
+
 !! I set goals with percentiles, for example p99 under 200 ms, because an average hides the slow requests.
 !! Parts in a row multiply their failures. Parts side by side protect each other.
 !! I ask how old an answer may be, because that decides whether I can use copies.

@@ -126,6 +126,14 @@ cols: | Example | Way
 
 And one place you can never reach: the **browser** of the user. So give it a short life, or a new file name.
 
+## The official words
+| They say | It means |
+| **Stale data** | A copy that is older than the truth |
+| **Invalidation (purge)** | Telling a copy that it is no longer good |
+| **Event driven invalidation** | A message about each change |
+| **Versioned key** | A new version gets a new name |
+| **Eventual consistency** | Right a little later |
+
 !! On a change I write to the database first, and only after that I delete the copy. Plus a lifetime, in case a delete gets lost.
 !! Even a lifetime of a few seconds catches most reads of a popular entry.
 !! For whole groups I put a version into the key, because nobody can delete 10,000 entries at once.

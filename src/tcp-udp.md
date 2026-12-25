@@ -109,6 +109,15 @@ cols: Take | For | Because
 
 In nearly every design the answer is TCP, and you do not even mention it. You mention UDP when somebody speaks, plays or watches **live**.
 
+## The official words
+| They say | It means |
+| **Three way handshake** | SYN, SYN ACK, ACK |
+| **Sequence number, acknowledgement** | The number of each byte, and "I have it up to here" |
+| **Retransmission** | Sent again because no answer came |
+| **Flow control, congestion control** | Not too quick for the other side, and not for the road |
+| **Datagram** | One single packet of UDP |
+| **QUIC** | Reliable like TCP, but built on UDP. HTTP/3 uses it |
+
 !! TCP needs one round trip to open, so I keep connections open and use a pool to the database.
 !! I use UDP when fresh data is worth more than complete data, for example for calls and live games.
 !! For money, messages and files I use TCP, because every byte must arrive.

@@ -22,7 +22,7 @@ cols: The question | The lesson
 ## The three hours of today
 ::plan Today's timetable
 read | day-13 | This plan and questions about days 1 to 12 | 10 | first
-read | staying-up | Staying up: what if this box dies? | 13 | first
+read | staying-up | Staying up: what if this box dies? | 14 | first
 read | many-regions | One system in many countries | 14 | first
 break | | Stand up, drink some water | 5
 read | watching | Monitoring: how you know that something is wrong | 13
@@ -30,7 +30,7 @@ read | safe | Security in ten minutes | 12
 break | | A short walk through the flat | 5
 do | try-scheduler | Your turn: design a job scheduler | 35 | first
 read | solve-scheduler | Solution: a job scheduler | 18 | first
-read | design-docs | Google Docs, designed together | 16 | first
+read | design-docs | Google Docs, designed together | 17 | first
 break | | Eat something small | 5
 say | review-13 | Day 13 out loud | 21
 ::

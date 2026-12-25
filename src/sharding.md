@@ -139,6 +139,12 @@ zone Shard C@2,0,2,1
 
 > note: Partition or shard?|Many books use both words for the same thing. Often "partition" means pieces **inside one machine**, for example one piece for each month. Then "delete the orders of March" is one quick step: throw the piece away.
 
+## The official words
+| They say | It means |
+| **Hash, range partitioning** | By a mixed number, or from A to F |
+| **Resharding, rebalancing** | Cutting anew and moving rows |
+| **Scatter gather (cross shard query)** | Ask all parts and put the answers together |
+
 !! I cut only when one machine cannot hold the data or take the writes. Before that: indexes, a bigger machine, a cache, followers.
 !! The shard key needs many different values, even use, and it should be in most questions.
 !! Things that are read together get the same shard key, so that one question goes to one machine.

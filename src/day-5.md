@@ -23,10 +23,10 @@ cols: The trouble | The lesson
 ::plan Today's timetable
 read | day-5 | This plan and questions about days 1 to 4 | 10 | first
 read | replication | Replication: the same data on several machines | 16 | first
-read | sharding | Sharding: the data cut over many machines | 14 | first
+read | sharding | Sharding: the data cut over many machines | 15 | first
 break | | Stand up, drink some water | 5
 read | hash-ring | Consistent hashing: a ring that finds the machine | 14 | first
-read | unique-ids | Unique ids: numbers that nobody else has | 13
+read | unique-ids | Unique ids: numbers that nobody else has | 14
 break | | A short walk through the flat | 5
 read | cap | CAP: when two machines cannot hear each other | 13 | first
 read | quorum | Quorum and leaders: how machines agree | 15 | first

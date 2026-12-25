@@ -114,6 +114,14 @@ Do many screens need different fields? +> REST: no
 
 Unless there is a strong reason, say: "I take REST for the outside. It is simple and everybody can use it. Between my services I would use gRPC." Then go on. Nobody wants to spend ten minutes here.
 
+## The official words
+| They say | It means |
+| **RPC (remote procedure call)** | Calling a function on another machine |
+| **Protocol Buffers** | The small packed form that gRPC sends |
+| **Over fetching, under fetching** | More than you need, or too little so you ask again |
+| **Resolver** | The function that gets one field in GraphQL |
+| **N+1 problem (DataLoader)** | One question for each line of a list, and the helper that joins them |
+
 !! REST for the outside, gRPC between my own services, GraphQL when many screens need different fields.
 !! GraphQL saves trips, but I must watch the N + 1 problem and limit large questions.
 !! gRPC sends small binary messages over HTTP/2 and has a strict contract for both sides.

@@ -112,6 +112,12 @@ lane Hidden until :: 0-1 2 min; 1-2 3 min; 2-3 4 min; 3-4 5 min; 4-5 6 min; 5-6 
 
 If the worker dies, the signs stop. Two minutes later somebody else gets the job. Still better is to have no long jobs at all, only thousands of short ones. That is the next lesson.
 
+## The official words
+| They say | It means |
+| **Presigned URL** | The phone uploads straight to the storage |
+| **Checksum** | A short number that shows whether something changed |
+| **Worker, visibility timeout** | Who does the slow work, and how long a job is hidden |
+
 !! I cut a large file into parts of some megabytes. After a break only the missing parts are sent.
 !! The bytes go directly into the file storage. My servers give the permissions and keep the list.
 !! For work that takes minutes I answer at once with a number, and the client asks for the state.

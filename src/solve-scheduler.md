@@ -141,6 +141,13 @@ cols: Did you have it? | Why it matters
 {good} Only the next run is written | "For ever" fits into one row
 ::
 
+## The official words
+| They say | It means |
+| **Cron expression** | Five fields that say when |
+| **SKIP LOCKED** | Take the next free row, do not wait for a locked one |
+| **At least once, idempotent** | It may run twice, so twice must do no harm |
+| **DAG (Airflow)** | Which job waits for which |
+
 !! The clock only finds what is due and puts it into a queue. The workers do the work.
 !! A task is on loan. Without a sign of life somebody else gets it, so it may run twice and must bear that.
 !! For repeated tasks I write only the next run, calculated in the time zone of the task.

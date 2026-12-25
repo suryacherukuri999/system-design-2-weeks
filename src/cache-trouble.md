@@ -114,6 +114,13 @@ Nothing found | Do I remember that too?
 Cache dead | Does the database survive it?
 ::
 
+## The official words
+| They say | It means |
+| **Single flight (request coalescing)** | One asks, the others wait for that answer |
+| **Cache penetration, negative caching** | Questions for nothing, and remembering "there is nothing" |
+| **Cache avalanche** | Very many copies run out together |
+| **Stale while revalidate** | Give the old copy now, fetch the new one behind it |
+
 !! Against a stampede: only one request fetches, the others wait or get the old value.
 !! I add jitter to every lifetime, so that entries do not end together.
 !! I always say what happens when the cache is gone: limit the requests, serve an old page, protect the database.

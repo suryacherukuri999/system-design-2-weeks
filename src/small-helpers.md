@@ -104,6 +104,12 @@ cols: Question | Helper | Mistake
 
 > tip: Always add this sentence|"This is an estimate, about 1% off. Is that good enough here?" For likes and trends: yes. For money: no.
 
+## The official words
+| They say | It means |
+| **False positive** | Wrongly yes |
+| **HyperLogLog (cardinality)** | About how many different ones |
+| **Probabilistic data structure** | Small and quick, but only nearly right |
+
 !! A Bloom filter says "surely not" or "maybe". I put it in front of the expensive place.
 !! For counting different visitors I take HyperLogLog: 12 KB, and about 1% mistake.
 !! These are estimates. For money I count exactly.

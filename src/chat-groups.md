@@ -104,6 +104,12 @@ cols: | Send | Offline people | Ticks
 {ip} **100,000 and more** | A channel, one message for each chat server | They fetch it when they open the app | Only a counter
 ::
 
+## The official words
+| They say | It means |
+| **Write amplification** | One message becomes very many writes |
+| **Read receipt** | Who has read it |
+| **Mention** | Somebody is called by name |
+
 !! I store a group message once and send it to those who are online. The others fetch it with their bookmark.
 !! For very large channels I send one message to each chat server, not to each person.
 !! "Read by whom" needs no extra notes. Each member has one number: read up to.

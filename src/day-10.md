@@ -31,7 +31,7 @@ read | moving-drivers | Things that move: a million cars | 11 | first
 read | matching | One ride, one driver | 12 | first
 break | | A short walk through the flat | 5
 do | try-uber | Your turn: design Uber | 35 | first
-read | solve-uber | Solution: Uber | 15 | first
+read | solve-uber | Solution: Uber | 16 | first
 break | | Eat something small | 5
 say | review-10 | Day 10 out loud | 20
 ::

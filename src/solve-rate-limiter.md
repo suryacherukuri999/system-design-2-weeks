@@ -139,6 +139,13 @@ cols: Did you have it? | Why it matters
 
 Did you miss the giant customer? Most people do. It is the kind of thing that they ask at the end to see how you think.
 
+## The official words
+| They say | It means |
+| **Fixed window, sliding window** | By the clock minute, or over the last 60 seconds |
+| **Lua script (atomic)** | Read and count as one step in Redis |
+| **Fail open, fail closed** | When the counter is broken: let all in, or nobody |
+| **Retry-After** | The header that says when to come again |
+
 !! Memory fits into one machine, but a million questions per second do not. So I cut the customers into shards.
 !! The limiter protects the API, so it must never be the reason why the API stands still.
 !! For very large customers the gateway fetches many coins at once and spends them from its own memory.

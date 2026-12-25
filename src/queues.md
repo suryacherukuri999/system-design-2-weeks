@@ -121,6 +121,12 @@ Then watch one number: **how old is the oldest message?** If it grows, the worke
 
 > warn: When not to use a queue|If the user needs the answer now ("is my password right?"), a queue only makes it slower and harder. Use it for work that may happen a moment later.
 
+## The official words
+| They say | It means |
+| **Acknowledgement (ack)** | "I am done with this one" |
+| **Dead letter queue (DLQ)** | The place for messages that fail again and again |
+| **Backpressure** | Telling the sender to go slower |
+
 !! While the user waits I do only the needed part. The rest goes into a queue, so peaks and failures do not reach the user.
 !! A message is deleted only after the worker says "done". So nothing gets lost, but a message can come twice.
 !! After some tries a message goes into the dead letter queue with an alarm, so that one bad message does not hold up the others.

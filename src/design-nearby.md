@@ -123,6 +123,12 @@ cols: What happens | What Anna notices
 2. "I watch the time of a search at p99, and how many searches find fewer than five places."
 3. "With more time I would talk about sorting by taste, and about showing the way."
 
+## The official words
+| They say | It means |
+| **Proximity service** | "What is near me" as a service of its own |
+| **Read replica** | A copy only for reading |
+| **Geohash index** | The squares as a column with an index |
+
 !! This is a reading problem: 500 searches for each change. So I use copies in memory and no shards.
 !! The key in the cache is the box, not the exact place. So thousands of people share one entry.
 !! First the boxes, then the filter, then the real distance.

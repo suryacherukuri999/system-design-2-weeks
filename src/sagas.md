@@ -136,6 +136,11 @@ cols: What happens | Then
 {plain} Saved, but the next service was never told | The outbox (day 7)
 ::
 
+## The official words
+| They say | It means |
+| **Compensating transaction** | The step that undoes an earlier one |
+| **TCC (try, confirm, cancel)** | Reserve, then take it, or let it go |
+
 !! There is no transaction over several services. So I take a saga: small steps, and each one has an opposite step.
 !! What is easy to take back comes first. What cannot be taken back comes last.
 !! One leader writes down each step, so after a crash it knows where it was and goes on with the same key.

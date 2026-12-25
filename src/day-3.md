@@ -24,9 +24,9 @@ cols: The question | The lesson
 ::plan Today's timetable
 read | day-3 | This plan and questions about days 1 and 2 | 10 | first
 read | rest | REST: an API that nobody has to guess | 14 | first
-read | safe-repeats | Idempotency: when a request comes twice | 12 | first
+read | safe-repeats | Idempotency: when a request comes twice | 13 | first
 break | | Stand up, drink some water | 5
-read | grpc-graphql | gRPC and GraphQL: when REST is not the best | 12
+read | grpc-graphql | gRPC and GraphQL: when REST is not the best | 13
 read | live-updates | Live updates: polling, SSE, WebSocket, webhook | 14 | first
 break | | A short walk through the flat | 5
 read | login | Login: who are you, and what may you do? | 13

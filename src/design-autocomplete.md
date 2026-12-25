@@ -157,6 +157,11 @@ cols: What happens | What we do
 ## 6. Finish
 Three sentences: "The weakest point is the quality of the lists, so I would test new lists on a few people first. I watch the time per answer and how often somebody presses on a suggestion. With more time I would add the language, the place and the last searches of the person."
 
+## The official words
+| They say | It means |
+| **Trie (prefix tree)** | A tree of letters |
+| **Top k** | The best few for each beginning |
+
 !! I calculate the ten best for each beginning beforehand. Then an answer is one look into memory.
 !! Learning runs every hour beside it, and a small stream adds sudden trends.
 !! The browser waits 100 ms, and the CDN answers the short beginnings.

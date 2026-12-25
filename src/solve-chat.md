@@ -135,6 +135,14 @@ cols: Did you have it? | Why it matters
 {good} Groups stored once | 1 write instead of 500
 ::
 
+## The official words
+| They say | It means |
+| **End to end encryption** | Only the two phones can read it |
+| **Session registry** | The list of who hangs on which server |
+| **Sequence number** | A counter in each chat |
+| **Offline sync** | What waits for a phone that was off |
+| **Presence** | Who is online now |
+
 !! A chat is two systems: servers that hold lines, and servers that think.
 !! The message is safe before Anna sees a tick. Everything after that can be repeated.
 !! Each chat has its own numbers. So a phone needs only one sentence after a break: "everything after 55".

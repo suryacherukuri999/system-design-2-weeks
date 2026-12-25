@@ -105,6 +105,12 @@ Cover the right side with your hand and say the numbers aloud.
 | Writes per second on one SQL database | 5,000 |
 | Reads per second on one Redis | 100,000 |
 
+## The official words
+| They say | It means |
+| **Order of magnitude** | Ten times more or less |
+| **Capacity planning** | How many machines to buy |
+| **Powers of two** | 2 to the 10 is about a thousand, 2 to the 20 about a million |
+
 !! A day has about 100,000 seconds, so 1 million a day is about 10 per second.
 !! Memory is about a thousand times quicker than a disk, and distance is the slowest thing of all.
 !! One SQL database takes about 5,000 writes per second. Above that I think about shards.

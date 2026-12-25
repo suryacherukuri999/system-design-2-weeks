@@ -107,6 +107,14 @@ cols: Word | Means | Example
 
 A goal of 99.9% also says: 0.1% **may** go wrong. With 10 million requests a month, 10,000 may fail. This is your **error budget**. Is there some left? Then bring out new things. Is it used up? Then first make it stable.
 
+## The official words
+| They say | It means |
+| **Redundancy, failover** | More than one of each, and the spare takes over |
+| **Fault tolerance** | It goes on although a part is broken |
+| **Availability zone** | A building of its own, with its own power |
+| **Graceful degradation** | A simpler page instead of no page |
+| **Chaos engineering** | Breaking parts on purpose, to see if the rest holds |
+
 !! I put my finger on each box and ask: what if this one dies? What exists only once gets a twin in another building.
 !! I plan the room as well: if one of three dies, the other two must carry everything.
 !! Most failures come from changes. So a new version goes to 1% first, and the way back is prepared.

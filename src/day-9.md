@@ -23,10 +23,10 @@ cols: The question | The lesson
 read | day-9 | This plan and questions about days 1 to 8 | 9 | first
 read | big-uploads | Big files: up, without starting again | 13 | first
 read | video-work | One video, 3,000 small files | 14 | first
-read | streaming | Streaming: the player chooses the quality | 12 | first
+read | streaming | Streaming: the player chooses the quality | 13 | first
 break | | Stand up, drink some water | 5
 do | try-youtube | Your turn: design YouTube | 35 | first
-read | solve-youtube | Solution: YouTube | 16 | first
+read | solve-youtube | Solution: YouTube | 17 | first
 break | | A short walk through the flat | 5
 read | file-sync | The same files on all my devices | 12
 read | design-dropbox | Design Dropbox together | 17

@@ -146,6 +146,11 @@ cols: Did you have it? | Why it matters
 {good} Save first, then tick off | A crash loses nothing
 ::
 
+## The official words
+| They say | It means |
+| **URL normalization** | Many ways to write one address become one |
+| **SimHash (near duplicates)** | Finds texts that are almost the same |
+
 !! Each website has its own queue, and each queue belongs to one worker. So I am polite without any lock.
 !! A Bloom filter says "surely new" or "probably known". Its mistake costs me a page, and that is fine here.
 !! First save, then tick off. A page may be loaded twice, but it is never lost.

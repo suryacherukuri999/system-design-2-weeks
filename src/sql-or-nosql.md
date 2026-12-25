@@ -117,6 +117,13 @@ But each kind must be run, watched and repaired by somebody. So begin with one, 
 
 > warn: Two sentences to avoid|"NoSQL, because SQL does not scale." Large companies run SQL with many shards. And: "MongoDB, because I know it." Say what the data needs, and only then a name.
 
+## The official words
+| They say | It means |
+| **Relational** | Tables with fixed columns, and SQL |
+| **Access pattern** | The questions the app will ask |
+| **BASE** | Nearly always there, right a little later. The other side of ACID |
+| **Polyglot persistence** | Several kinds of database in one system |
+
 !! SQL is my normal choice: rules, joins, transactions, and questions I do not know yet.
 !! With NoSQL I start from the questions, and build one table for each question.
 !! Chat messages: endless writes and one known question, so a wide-column database, grouped by chat.

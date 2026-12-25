@@ -23,11 +23,11 @@ cols: The question | The lesson
 ## The three hours of today
 ::plan Today's timetable
 read | day-6 | This plan and questions about days 1 to 5 | 10 | first
-read | caching | Caching: a copy close by | 14 | first
-read | fresh-or-old | Cache invalidation: getting rid of old copies | 12 | first
+read | caching | Caching: a copy close by | 15 | first
+read | fresh-or-old | Cache invalidation: getting rid of old copies | 13 | first
 break | | Stand up, drink some water | 5
-read | cache-trouble | Cache stampede and more: when caches go wrong | 13 | first
-read | redis | Redis, the quick shelf | 11
+read | cache-trouble | Cache stampede and more: when caches go wrong | 14 | first
+read | redis | Redis, the quick shelf | 12
 break | | A short walk through the flat | 5
 read | files | Object storage: photos, videos and other files | 15 | first
 read | fan-out | Fan-out: one post, a million readers | 13 | first

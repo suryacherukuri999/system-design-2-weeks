@@ -124,6 +124,13 @@ cols: Harmless | Breaks it
 
 Only if you must break something, you make a second version, `/v2/recipes`, and keep the first one alive for a while.
 
+## The official words
+| They say | It means |
+| **Stateless** | Each call brings everything that is needed |
+| **Cursor pagination** | Go on after the last one, not "page 7" |
+| **API versioning** | /v1 and /v2 side by side, so that old apps go on |
+| **OpenAPI** | The description of the calls that programs can read |
+
 !! I name things with plural nouns, and the HTTP method is the verb.
 !! For feeds I use a cursor, because counting gets slow on late pages and shows rows twice when new ones arrive.
 !! If the work takes long, I answer 202 at once and give an address for the result.

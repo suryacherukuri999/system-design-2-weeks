@@ -139,6 +139,13 @@ cols: Did you have it? | Why it matters
 {good} The open line for one single car | You used day 8
 ::
 
+## The official words
+| They say | It means |
+| **Geospatial index (H3, geohash)** | Which drivers are near |
+| **Trip state machine** | Asked, accepted, on the way, driving, done |
+| **Surge pricing** | Dearer where many want a car |
+| **Lease (driver lock)** | A driver is asked by one trip only |
+
 !! Positions live in memory and repair themselves. Rides live in SQL and are never lost.
 !! The matching finds cars in memory, but it decides in the database with one conditional update.
 !! Each city is its own small system. A failure stays there.

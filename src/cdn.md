@@ -117,6 +117,13 @@ The CDN answers 95% | 5% are left for you | 0.5 TB a day
 
 The CDN also stops most attacks, because it has far more room than one attacker can fill. When do you **not** need it? When all users sit near your servers, or when nearly every answer is different for each person.
 
+## The official words
+| They say | It means |
+| **PoP (point of presence), edge** | One of the many small places near the users |
+| **Cache hit ratio** | How many of 100 are answered by the near place |
+| **Versioned URL** | The version is in the name, so an old copy disturbs nobody |
+| **Origin shield** | One more level in front of the origin |
+
 !! Distance is the slowest part, so photos, videos and scripts go to a CDN near the user.
 !! Files get a new name for each version and may be kept for a year. The page itself is kept for a minute.
 !! Private files get a signed link with a time limit, so the CDN can still deliver them.

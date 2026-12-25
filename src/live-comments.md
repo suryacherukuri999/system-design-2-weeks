@@ -125,6 +125,12 @@ cols: | Chat | Live comments
 {good} The hard part | Nothing lost, right order | The mass of readers
 ::
 
+## The official words
+| They say | It means |
+| **SSE (server sent events)** | A line on which only the server speaks |
+| **Fan out** | One comment goes to all who watch |
+| **Batching** | Many reactions in one message |
+
 !! Nobody can read 2,000 comments per second. So I save all and show each viewer about three.
 !! One comment goes to 50 servers, and each server passes it on to its own viewers. Two stages.
 !! First sign up for the new ones, then load the old ones. So there is no gap.

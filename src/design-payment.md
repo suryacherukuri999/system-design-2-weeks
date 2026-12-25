@@ -133,6 +133,14 @@ cols: What happens | What we do
 ## 6. Finish
 Three sentences: "The weakest point is the one database, so it has a follower that has confirmed every write, and a tested failover. I watch how many payments stay in 'not clear' and how many differences we find each night. With more time I would talk about several currencies and about fraud."
 
+## The official words
+| They say | It means |
+| **PSP (payment service provider)** | The company that talks to the card networks |
+| **Authorize, capture** | Reserve the money, and take it later |
+| **Idempotency key** | One number for one payment |
+| **Tokenization (PCI DSS)** | We keep a stand in for the card, never the card |
+| **Refund, chargeback** | We give it back, or the bank takes it back |
+
 !! By numbers this is a small system. It is about being right, not about being fast.
 !! The state, the entries and the message for the others are written in one transaction.
 !! Every night I compare my books with the list of the payment company. This finds what all other nets have missed.

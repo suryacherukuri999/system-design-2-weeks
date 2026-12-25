@@ -105,6 +105,13 @@ cols: You find | Think of
 ## Your turn: two minutes
 A music app: 30 million people a day, each plays 20 songs, one song has 4 MB. How many songs start per second? How much is on the line? What follows? Take a pencil. The answer is under the first question below.
 
+## The official words
+| They say | It means |
+| **Back of the envelope estimation** | A quick sum with round numbers |
+| **QPS (RPS)** | Questions in one second |
+| **Read to write ratio** | How many reads for one write |
+| **Bandwidth** | How much can go through the line in a second |
+
 !! I round boldly: 86,400 seconds, I take 100,000.
 !! I compare reads and writes first. That tells me whether I need caches or shards.
 !! After each sum I say what follows from it for the design.

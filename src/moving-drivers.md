@@ -86,6 +86,13 @@ row Drawn: 1:cool, 2:cool, 3:cool, 4:cool, 5:cool
 
 A standing car sends less often. This saves battery, and we save a lot of messages.
 
+## The official words
+| They say | It means |
+| **Write heavy** | Very many small changes each second |
+| **TTL** | A dot that has not moved for long goes away |
+| **Sharding by city** | Each part holds one area |
+| **Interpolation** | The picture moves smoothly between two dots |
+
 !! Only the newest position counts. So I write it over the old one in memory, one Redis for each city.
 !! A car that is silent for 30 seconds is taken off the map.
 !! If the memory is lost, it repairs itself: after four seconds all cars have reported again.

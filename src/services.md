@@ -107,6 +107,12 @@ How does the gateway know where a service lives? Each server writes its address 
 
 And when one service is down, the page still comes, with a hole in it. You know this from the last lesson.
 
+## The official words
+| They say | It means |
+| **Modular monolith** | One program with clean rooms inside |
+| **Choreography, orchestration** | Each reacts to the news, or one conductor tells them |
+| **Bounded context** | One area in which each word has one meaning |
+
 !! I begin with one program with clear walls inside, and take a part out when it has a reason.
 !! Each service owns its data. The others ask it, or listen to its events.
 !! I ask when I need the answer now. I tell when something has happened.

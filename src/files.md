@@ -125,6 +125,12 @@ Archive | Must be kept by law. It takes minutes to hours to get them back | a te
 
 A rule can move files by itself: "after 90 days to cool, after a year to the archive". Say it whenever the sums give you petabytes.
 
+## The official words
+| They say | It means |
+| **Durability (eleven nines)** | How sure it is that nothing gets lost |
+| **Storage class** | Warm and dear, or cold and cheap |
+| **Metadata** | The facts about a file, kept in the database |
+
 !! Files go into object storage, the facts about them into the database, and the CDN brings them to the people.
 !! The phone uploads directly with a signed link, so my servers never carry the bytes.
 !! Large files are sent in parts, so after a break only the missing part is sent again.

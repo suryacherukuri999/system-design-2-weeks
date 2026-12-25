@@ -90,6 +90,11 @@ As many cars as people | normal price | 1 | good
 
 This is known as **surge pricing**. A higher price brings more drivers, and some people take the train. The price is fixed when Anna says yes. It does not jump during the ride.
 
+## The official words
+| They say | It means |
+| **Lease** | A driver is asked by one trip only, for some seconds |
+| **Batching** | Collect for two seconds, then find the best pairs |
+
 !! I find candidates in memory, and ask for the real driving time only for these few.
 !! A driver is reserved with one conditional update in the database. Only one request can win.
 !! Every offer has an end. After 15 seconds the next driver is asked.

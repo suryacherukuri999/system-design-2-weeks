@@ -127,6 +127,12 @@ cols: Name | Special talent | Example
 
 When you have many services behind one address, you draw an **API gateway** where the load balancer stands: it checks the login and the limits once, for all of them. With one simple app, a load balancer is enough.
 
+## The official words
+| They say | It means |
+| **L4, L7** | Looks only at addresses, or reads the call |
+| **Active passive** | A second one waits, and takes over the address |
+| **Connection draining** | No new calls, the old ones may finish |
+
 !! I use a layer 7 load balancer with health checks, and I keep the app servers stateless.
 !! Fewest open requests is safer than taking turns when some requests take much longer.
 !! The load balancer must not be a single point of failure, so it runs as a pair, or I take a managed one.

@@ -131,6 +131,13 @@ Nearest neighbours +> affordable mobile
 
 Words are better for names, part numbers and error codes. Meaning is better for questions in normal language. So today many shops ask both and join the two lists.
 
+## The official words
+| They say | It means |
+| **Analyzer, tokenizer, stemming** | Cut into words and make them alike |
+| **TF IDF, BM25** | Points for how well a text fits |
+| **Facet (aggregation)** | Counting by group, like "red (12)" |
+| **Vector search, hybrid search** | Same meaning in other words, and both ways together |
+
 !! An inverted index says for each word in which texts it stands. The question goes through the same steps as the texts.
 !! First quickly for all, then carefully for the best thousand.
 !! The database is the truth. The search is a copy that follows its changes, about a second behind.

@@ -130,6 +130,12 @@ cols: | In the database | In Redis, with an end time
 
 > tip: Ask this first|"Strictly never twice, or is a controlled few too many allowed?" Airlines sell a few more tickets than seats (**overbooking**), because some people never come. For a concert the answer is: never.
 
+## The official words
+| They say | It means |
+| **Pessimistic lock (SELECT FOR UPDATE)** | Lock the row first |
+| **Optimistic concurrency control** | Save only if the version is still the same |
+| **Reservation with a TTL** | Kept for ten minutes, then free again |
+
 !! I never check and then write. The check is part of the UPDATE, and the number of changed rows is the answer.
 !! A held seat has an end time, and a hold that has run out counts as free. So nobody has to clean up.
 !! A unique rule in the table is the last wall, whatever happens in the program.

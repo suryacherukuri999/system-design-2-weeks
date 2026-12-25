@@ -144,6 +144,12 @@ cols: Did you have it? | Why it matters
 {good} CDN with 95 of 100 requests | Nothing else can carry this traffic
 ::
 
+## The official words
+| They say | It means |
+| **Transcoding pipeline** | From the upload to all the qualities, step by step |
+| **Adaptive bitrate** | The player changes the quality to fit your network |
+| **Metadata** | Title, length, owner: everything but the film |
+
 !! Two halves: coming in through storage, queue and workers, going out through the CDN.
 !! Each piece is a small, unchanging file. This is good for the workers, for the player and for the CDN.
 !! The player measures and chooses. My servers only answer small questions.

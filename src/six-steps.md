@@ -137,6 +137,12 @@ because ... > the price is ...
 | Hides what they do not know | "I do not know this exactly. I would think about it this way ..." |
 | Never says a disadvantage | Each choice has a price. Say it before they ask |
 
+## The official words
+| They say | It means |
+| **Functional requirements** | What it can do |
+| **Non functional requirements** | How well: how many users, how quick, how safe |
+| **Bottleneck** | The part that is full first |
+
 !! Before I draw, may I ask a few questions about size and what matters most?
 !! I start with the simplest design that works, and then look what breaks first.
 !! I choose this because of ..., and the price for it is ...

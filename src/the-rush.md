@@ -132,6 +132,13 @@ row In the rush: seats:ok, buy:ok, map, off:dim, off:dim
 note: Prepared switches (feature flags) turn parts off without bringing out a new version
 ::
 
+## The official words
+| They say | It means |
+| **Virtual waiting room** | A queue in front of the shop |
+| **Atomic decrement** | "Take one if there is one" as a single step |
+| **Overselling** | More sold than there is |
+| **Pre warming** | Everything is ready before the start |
+
 !! A rush takes seconds, a new server takes minutes. So for a known event I prepare, and I keep some air for the unknown ones.
 !! A waiting room lets in only as many as the shop can serve. The number that may come in is one small file on the CDN.
 !! If it is still too much I do less, and I say no early. Paying is the last thing that I switch off.

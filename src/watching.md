@@ -97,6 +97,14 @@ Learn | A test for it, and a check on settings. Nobody is blamed | write-up
 
 Look at the fourth line. First stop the pain, then search for the reason. Say this sentence, it shows experience.
 
+## The official words
+| They say | It means |
+| **Golden signals** | Latency, traffic, errors, saturation |
+| **OpenTelemetry** | The common standard for all three |
+| **SLO, error budget** | The goal, and how much may still go wrong |
+| **On call** | Who is woken up |
+| **Canary, blue green, rolling** | A few users first, two sets, or one machine after the other |
+
 !! For each service I watch traffic, errors, p99 and how full it is, and one number that belongs to the product.
 !! Metrics say that something is wrong, traces say where, logs say why. One number for each request ties them together.
 !! I wake people for what users feel, and the first step is always to stop the pain.

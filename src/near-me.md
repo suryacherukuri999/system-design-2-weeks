@@ -107,6 +107,12 @@ cols: | It stands still | It moves
 
 Today you design one of each: first "restaurants near me", then Uber.
 
+## The official words
+| They say | It means |
+| **Bounding box** | A simple frame, checked first |
+| **Haversine formula** | The distance along the round earth |
+| **Radius search** | All within so many metres |
+
 !! A normal index knows only one direction. So I cut the map into boxes with names, and index the name.
 !! I always look into my box and its eight neighbours, and measure the real distance at the end.
 !! First I ask: do the things stand still or do they move? That is a reading problem or a writing problem.

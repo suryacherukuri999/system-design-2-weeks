@@ -114,6 +114,11 @@ cols: Needs it | Does not need it
 {plain} An order with its lines | Measurements, notes for the technicians
 ::
 
+## The official words
+| They say | It means |
+| **Crash recovery** | After a power cut the notebook is read again |
+| **Pessimistic, optimistic locking** | Lock first, or check at the end |
+
 !! Changes that only make sense together go into one transaction: all or nothing.
 !! The database writes a short line into its log before it says "done", so a saved thing survives a power cut.
 !! I never call another company inside a transaction. I save a note in the same transaction and send it afterwards.

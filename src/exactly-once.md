@@ -119,6 +119,13 @@ Log reader > Kafka
 
 > tip: The sentence they wait for|"The queue delivers at least once. My workers note the number of each message in the same transaction as the work. So each message counts exactly once."
 
+## The official words
+| They say | It means |
+| **Effectively once** | It may come twice, but it counts once |
+| **Idempotent consumer** | A second copy changes nothing |
+| **Transactional outbox** | The change and the news in one transaction |
+| **CDC (Debezium)** | Reads the log of the database and sends the news |
+
 !! Exactly once on the way does not exist. At least once, plus a worker that ignores doubles, gives the same result.
 !! The note "message 7 is done" is written in the same transaction as the work.
 !! With an outbox the order and its message are saved together. So nothing is saved and then forgotten.

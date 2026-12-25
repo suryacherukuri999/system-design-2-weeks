@@ -21,12 +21,12 @@ cols: The question | The lesson
 ## The three hours of today
 ::plan Today's timetable
 read | day-12 | This plan and questions about days 1 to 11 | 9 | first
-read | search-index | Search: from the word to the text | 15 | first
-read | design-autocomplete | Autocomplete, designed together | 16 | first
+read | search-index | Search: from the word to the text | 16 | first
+read | design-autocomplete | Autocomplete, designed together | 17 | first
 break | | Stand up, drink some water | 5
 read | small-helpers | Bloom filter and two more small helpers | 14
 read | design-top-k | The top ten right now (top K), designed together | 16 | first
-read | design-ad-clicks | Ad clicks, designed together | 17
+read | design-ad-clicks | Ad clicks, designed together | 18
 break | | A short walk through the flat | 5
 do | try-crawler | Your turn: design a web crawler | 35 | first
 read | solve-crawler | Solution: a web crawler | 18 | first

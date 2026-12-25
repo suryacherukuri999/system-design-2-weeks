@@ -23,12 +23,12 @@ cols: The promise | The lesson
 ::plan Today's timetable
 read | day-4 | This plan and questions about days 1 to 3 | 10 | first
 read | tables | Tables, keys and joins | 13
-read | data-model | The data model of a photo app | 13 | first
+read | data-model | The data model of a photo app | 14 | first
 read | indexes | Indexes: one row out of a billion | 14 | first
 break | | Stand up, drink some water | 5
-read | on-disk | B-tree and LSM tree: how the data lies on the disk | 13
+read | on-disk | B-tree and LSM tree: how the data lies on the disk | 14
 read | transactions | Transactions: all or nothing | 12 | first
-read | isolation | Locks and isolation: two people at the same moment | 11
+read | isolation | Locks and isolation: two people at the same moment | 12
 break | | A short walk through the flat | 5
 read | sql-or-nosql | SQL or NoSQL? | 13 | first
 do | try-short-links | Your turn: design a service for short links | 35 | first

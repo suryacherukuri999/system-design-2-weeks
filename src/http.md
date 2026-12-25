@@ -131,6 +131,15 @@ cols: | HTTP/1.1 | HTTP/2 | HTTP/3
 
 > note: Do I choose this in the interview?|Hardly. One sentence is enough: "The CDN and the load balancer speak HTTP/2 or HTTP/3 with the phone, inside I use HTTP/2."
 
+## The official words
+| They say | It means |
+| **Safe, idempotent** | Changes nothing, or changes nothing more the second time |
+| **Status code classes** | 2 good, 3 go elsewhere, 4 your mistake, 5 our mistake |
+| **Keep alive** | One connection for many calls |
+| **Multiplexing (HTTP/2)** | Many calls at once on one connection |
+| **Cache-Control, ETag** | How long it may be kept, and a mark to ask "still the same?" |
+| **Head of line blocking** | One slow thing holds up all behind it |
+
 !! 4xx means the client must change something. 5xx means that my side failed, and trying again later can help.
 !! HTTP is stateless, so any server can take any request. The logins lie in a shared store.
 !! PUT replaces the whole thing, PATCH changes a part of it.

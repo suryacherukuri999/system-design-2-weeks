@@ -80,6 +80,14 @@ Must somebody react within seconds? > Nightly batch: no
 Can each event be handled alone? > Stream engine: no
 ::
 
+## The official words
+| They say | It means |
+| **Batch, stream processing** | A big heap at once, or each thing as it comes |
+| **Map, shuffle, reduce** | Take apart, sort by word, add up |
+| **Event time, processing time** | When it happened, and when it was seen |
+| **Tumbling, sliding window** | One after the other, or overlapping |
+| **Data lake, data warehouse** | All raw files, or clean tables for questions |
+
 !! Batch works on a finished heap and is exact. Stream works on each event and is quick.
 !! I keep all raw events in cheap file storage. So I can always calculate again.
 !! In a stream I count by the time when something happened, and I wait a little for late events.

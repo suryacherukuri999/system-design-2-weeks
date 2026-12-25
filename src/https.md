@@ -121,6 +121,14 @@ Can both sides show a passport? Yes. Then only known services may talk to each o
 
 > warn: The classic breakdown|A certificate is only good for some weeks or months. If nobody renews it, all browsers show a red page and the site is as good as down. So: renew it by machine, and set an alarm two weeks before the end.
 
+## The official words
+| They say | It means |
+| **TLS handshake** | They agree on a key before the first call |
+| **Certificate, CA (certificate authority)** | The passport of the website, and the office that signs it |
+| **Asymmetric, symmetric encryption** | Two keys for the start, one quick key for the rest |
+| **Man in the middle** | Somebody who sits between the two and pretends |
+| **Forward secrecy** | A key stolen today does not open old talks |
+
 !! TLS ends at my load balancer, so the certificates lie in one place. For sensitive data it is locked again inside.
 !! A key pair is used once at the start, then a quick shared key does the rest.
 !! A new HTTPS line costs two round trips: one for TCP, one for TLS 1.3. So I keep lines open.

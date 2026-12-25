@@ -144,6 +144,11 @@ These numbers are only a feeling. A small chat may need shards earlier, a news p
 
 > ex: The narrow bridge|A road with four lanes leads over a bridge with one lane. A fifth lane helps nobody. First find the bridge. The slowest place in a system is called the **bottleneck**.
 
+## The official words
+| They say | It means |
+| **SPOF (single point of failure)** | The one part that takes everything down with it |
+| **Autoscaling** | Machines come and go with the number of users |
+
 !! I start simple and add a part only when I can say which problem it solves.
 !! The app servers are stateless, so I can add, remove or lose them at any time.
 !! Followers help with reading. Shards help with writing and size.

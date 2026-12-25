@@ -142,6 +142,14 @@ cols: Did you have it? | Why it matters
 {good} The plan is only a hint | You know what may be old
 ::
 
+## The official words
+| They say | It means |
+| **Double booking** | Two people get the same seat |
+| **Seat hold (TTL)** | Kept for ten minutes, then free again |
+| **Virtual waiting room** | A queue in front of the shop |
+| **Idempotent payment** | A second click does not pay twice |
+| **Read heavy** | Very many look, few buy |
+
 !! Of a million people only 20,000 can buy. The waiting room lets in 2,000 per minute, and the database hardly notices the rush.
 !! The seat is held with one conditional UPDATE and an end time. 0 rows changed means: somebody was quicker.
 !! First hold the seat, then reserve the money, then mark it as sold, then take the money.

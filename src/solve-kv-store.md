@@ -158,6 +158,11 @@ cols: Problem | Our answer
 
 > note: The sister question: a cache on many machines|"Design Redis on many machines" is the same, only easier. The truth lies in the database, so a lost value is not bad. One copy is often enough, and no voting. If the memory is full, throw out what was **not used for the longest time**.
 
+## The official words
+| They say | It means |
+| **Consistent hashing, virtual nodes** | A ring on which each machine stands many times |
+| **Tunable consistency** | You choose how many copies must answer |
+
 !! The ring says who has a key, three copies stand in three buildings, and two of three must answer.
 !! A short failure is bridged by a note, a long one is repaired by comparing check sums.
 !! There is no boss. Any machine can answer, and they tell each other who is alive.

@@ -25,11 +25,11 @@ read | one-seat | Double booking: one seat, two people | 15 | first
 read | the-rush | The rush: when everybody comes at ten o'clock | 17 | first
 break | | Stand up, drink some water | 5
 do | try-tickets | Your turn: design Ticketmaster | 35 | first
-read | solve-tickets | Solution: Ticketmaster | 18 | first
+read | solve-tickets | Solution: Ticketmaster | 19 | first
 break | | A short walk through the flat | 5
 read | sagas | Sagas: all or nothing over several services | 16 | first
 read | ledger | The ledger: money that nobody can doubt | 12
-read | design-payment | A payment system, designed together | 15
+read | design-payment | A payment system, designed together | 16
 break | | Eat something small | 5
 say | review-11 | Day 11 out loud | 21
 ::

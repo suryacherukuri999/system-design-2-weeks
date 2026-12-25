@@ -105,6 +105,13 @@ row Wrong: 3.33, 3.33, 3.33, one cent is lost:hot
 row Right: 3.34:ok, 3.33, 3.33, = 10.00:ok
 ::
 
+## The official words
+| They say | It means |
+| **Append only (immutable)** | Old lines are never changed |
+| **Reconciliation** | Compare our book with the one of the bank |
+| **Settlement** | The step in which the money really moves between the banks |
+| **Minor units** | Cents as whole numbers, never 0.1 plus 0.2 |
+
 !! I never store only a balance. I store movements, each one twice, and the sum is always zero.
 !! Entries are never changed. A mistake is made good by an opposite entry.
 !! The key is saved before the first try. After silence the state is "not clear", never "failed".

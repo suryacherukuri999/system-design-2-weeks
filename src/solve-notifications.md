@@ -146,6 +146,14 @@ cols: Did you have it? | Why it matters
 {good} The number of the message, checked twice | At the entrance and before sending
 ::
 
+## The official words
+| They say | It means |
+| **APNs, FCM** | The post services of Apple and Google |
+| **Priority queue** | The login code goes before the advertising |
+| **Deduplication** | The same message is not sent twice |
+| **User preferences, quiet hours** | What somebody wants, and nothing at night |
+| **Template** | The text with empty places for the names |
+
 !! Each road has its own queue and workers, so a dead email company does not slow down push messages.
 !! Login codes have their own fast road that adverts can never fill.
 !! The queue delivers at least once, and the number of the message makes sure that nobody gets it twice.

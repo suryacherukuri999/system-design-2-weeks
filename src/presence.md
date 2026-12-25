@@ -111,6 +111,11 @@ cols: What | Saved? | May it get lost? | May it be late?
 
 You know the words for it from day 5: messages must be **correct**, the green dot must only be **quick**. And some people do not want to be seen at all. So look at their settings before you show anything.
 
+## The official words
+| They say | It means |
+| **TTL** | No sign for a while, and the entry goes |
+| **Flapping** | Online, offline, online, because the network is bad |
+
 !! The phone sends its sign of life only to its chat server. Redis hears only when somebody comes or leaves.
 !! I do not tell 300 contacts. I tell only those who are looking at this moment.
 !! The status may be a minute old. A message may never be lost. So I treat them differently.

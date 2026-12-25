@@ -114,6 +114,13 @@ Retry | At most twice, with backoff and jitter, with the same key
 Fallback | Something useful instead of an error page
 ::
 
+## The official words
+| They say | It means |
+| **Circuit breaker: closed, open, half open** | All go through, nobody does, one may try |
+| **Graceful degradation (fallback)** | A simpler page instead of no page |
+| **Retry storm** | Everybody tries again and makes it worse |
+| **Deadline** | After this moment nobody needs the answer |
+
 !! Every call over the network gets a timeout. I retry only what may help, with backoff and jitter, and at one place in the chain.
 !! When a service is clearly down, a circuit breaker answers at once and gives it time to recover.
 !! For each helper I say what the user sees when it is down.

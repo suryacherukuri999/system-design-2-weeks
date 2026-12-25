@@ -90,6 +90,15 @@ row Machine C: 10923 to 16383:warm
 ## Redis or Memcached?
 Memcached is the older, simpler sister: only text under a key, no sorted sets, nothing after a restart. It is a good plain cache. In a new system nearly everybody takes Redis (or Valkey, which began as a copy of it).
 
+## The official words
+| They say | It means |
+| **Persistence (RDB, AOF)** | A photo from time to time, or a line for each change |
+| **Single threaded** | One command after the other |
+| **Sorted set (ZSET)** | A list that is always in order |
+| **Redis Cluster, hash slot** | 16,384 boxes shared out over the machines |
+| **Eviction policy** | What goes when the memory is full |
+| **Pipelining** | Many commands sent together |
+
 !! Redis runs one command after the other, so each command is atomic. That is perfect for counters, limits and locks.
 !! For a leaderboard I take a sorted set: adding, the top ten and "my place" are all under a millisecond.
 !! It is my quick copy. What must never get lost is in the real database.

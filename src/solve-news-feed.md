@@ -140,6 +140,14 @@ cols: Did you have it? | Why it matters
 {good} A cursor for scrolling | Shows that you have thought about real use
 ::
 
+## The official words
+| They say | It means |
+| **Timeline (home feed)** | The list you see |
+| **Social graph** | Who follows whom |
+| **Ranking** | Which post stands on top |
+| **Cursor pagination** | Go on after the last post you saw |
+| **Hybrid fan out** | Push for most, pull for the famous |
+
 !! Every person has a ready list of post numbers in Redis. So the start page is one read, plus 20 posts from the cache.
 !! Normal people push into the lists, stars are pulled when somebody reads. My border is about 100,000 followers.
 !! If the lists are gone, I build the page on the spot. Slower is better than empty.

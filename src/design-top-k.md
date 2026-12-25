@@ -147,6 +147,13 @@ cols: What happens | What we do
 ## 6. Finish
 Three sentences: "The weakest point is a sudden hot video, so I would watch the busiest worker and cut a video into pieces automatically. I watch how old the list is. With more time I would keep robots out of the numbers."
 
+## The official words
+| They say | It means |
+| **Heavy hitters** | Those that come most often |
+| **Min heap** | A small heap that always gives away its smallest |
+| **Sliding, tumbling window** | Always the last hour, or one hour after the other |
+| **Pre aggregation** | Each machine adds up its own part first |
+
 !! I never write each view into the database. A stream adds them up per minute.
 !! All views of one video go to the same worker. Each worker reports its ten best, and then I merge.
 !! For trends "nearly" is enough. For money it is not, and that is a different design.

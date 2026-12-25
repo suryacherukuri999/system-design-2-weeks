@@ -117,6 +117,12 @@ Anna | Server | Ben
 
 In HTTP the version travels as **ETag** in the answer and as `If-Match` in the request. The code 412 means: your condition is not true any more. This way of working is called **optimistic**: nobody is locked out, and only the rare clash gives extra work.
 
+## The official words
+| They say | It means |
+| **Exponential backoff, jitter** | Wait longer each time, plus a little by chance |
+| **Unique constraint** | The database itself refuses the second one |
+| **Optimistic concurrency (ETag)** | Save only if nobody was quicker |
+
 !! The client cannot know whether the request or only the answer got lost. So it will try again, and I must make that safe.
 !! One key for each wish. The server writes the key first, with a rule that it may exist only once, and repeats get the saved answer.
 !! Against overwriting I send a version number, and refuse the save if the version is old.

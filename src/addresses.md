@@ -103,6 +103,13 @@ App servers > Database
 
 Around each machine stands a guard with a list: who may come in, through which door? This guard is a **firewall**. The good rule for a database: only the app servers may come in, and nobody else.
 
+## The official words
+| They say | It means |
+| **Socket** | One end of a line: address and port |
+| **Subnet, CIDR** | One block of addresses, written like 10.0.1.0/24 |
+| **OSI model** | The same layers, counted as seven |
+| **Encapsulation** | Each layer puts its own wrapping around |
+
 !! Only the load balancer gets a public address. App servers and database stay in a private network.
 !! The IP address finds the machine, the port finds the program on it.
 !! Layer 4 sees addresses and ports. Layer 7 can read the request itself.

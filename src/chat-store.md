@@ -134,6 +134,14 @@ note: Each phone that gets number 61 hides number 58. Also a phone that was off
 
 On our side the text of 58 is emptied, and its row stays as a small mark.
 
+## The official words
+| They say | It means |
+| **Partition key, clustering key** | Which chat, and the order in it |
+| **Wide column store (Cassandra)** | Good for very many writes, sorted by time |
+| **Sequence number** | A counter in each chat |
+| **Retention** | How long messages are kept |
+| **Hot partition** | One chat with far too much in it |
+
 !! The chat and the month say which machine, the number in the chat says the order. So one read touches one group.
 !! Unread messages are never counted. It is the newest number minus the number that Ben has read.
 !! Photos go directly into the file storage. The message holds only a link.

@@ -149,6 +149,14 @@ cols: What happens | What we do
 ## 6. Finish
 Three sentences: "The weakest point is the memory with the numbers already seen, so it has a copy, and the night job is the net below it. I watch the difference between the live number and the number of the night. With more time I would talk about better ways to find false clicks."
 
+## The official words
+| They say | It means |
+| **Stream aggregation** | Adding up while the clicks come |
+| **Watermark, late events** | "Nothing older will come", and those that come anyway |
+| **Checkpoint** | The copy from which it goes on after a crash |
+| **Reconciliation** | Counted again at night from the raw clicks |
+| **Click fraud** | Clicks by machines or rivals |
+
 !! Every click is kept unchanged in cheap storage. So any number can be calculated again.
 !! The stream makes the live number, the night job makes the bill.
 !! Each click has a signed number from the moment the ad is shown, and I write "is 1,204", not "add 1,204".

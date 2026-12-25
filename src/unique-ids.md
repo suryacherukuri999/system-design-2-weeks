@@ -108,6 +108,12 @@ cols: Way | Size | Sorted by time | Asks somebody? | Use it
 
 > warn: A number is not a lock|Even if nobody can guess an address like `/orders/5a1f...`, the server must still check whether this user may see the order.
 
+## The official words
+| They say | It means |
+| **Snowflake ID** | Time, machine and counter in 64 bits |
+| **Clock skew** | The clock goes back, and numbers could come twice |
+| **Range allocation (ticket server)** | Hands out numbers in blocks |
+
 !! With one database I let it count. With many servers I take a UUID version 7 or a Snowflake number.
 !! If the time stands in front, new rows land at the end of the index, and "newest first" is free.
 !! Numbers must be unique, not complete. So a server may take a whole block and lose the rest.

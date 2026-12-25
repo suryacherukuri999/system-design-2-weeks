@@ -114,6 +114,12 @@ An example for the last column: at least one doctor must be on duty. Anna and Be
 
 > tip: What to say|"I do not rely on the level alone. For stock and seats I use one atomic UPDATE, or a version number." This is safer than remembering a table.
 
+## The official words
+| They say | It means |
+| **Dirty read** | Seeing what may still be taken back |
+| **Non repeatable read, phantom read** | The same row reads differently, or new rows appear |
+| **Lost update, write skew** | One change disappears, or two good changes break a rule together |
+
 !! Between "read" and "write" somebody else can slip in. So I use one atomic UPDATE, a lock, or a version number.
 !! Many want the same thing: lock it. Clashes are rare: a version number.
 !! Several versions of each row are kept, so readers and writers do not block each other.

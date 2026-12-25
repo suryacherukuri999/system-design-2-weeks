@@ -126,6 +126,12 @@ cols: Did you have it? | Why it matters
 {good} Clicks over a queue | Quick for the user, right after a minute
 ::
 
+## The official words
+| They say | It means |
+| **301, 302 redirect** | For ever, or for now |
+| **Cache aside** | Look in the cache first, then in the database |
+| **Custom alias, expiry** | A name of your own, and a last day |
+
 !! I throw 7 random signs, write them at once, and the primary key makes sure that a code exists only once.
 !! A link never changes, so caching is easy: 5 GB hold the 10 million most used links.
 !! I answer 302 and not 301, because we want to count each click.

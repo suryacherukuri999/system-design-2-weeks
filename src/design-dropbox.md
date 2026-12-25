@@ -137,6 +137,14 @@ cols: What happens | What we do
 2. "I measure the time from saving on the laptop to the arrival on the phone."
 3. "With more time I would talk about very large companies, and about searching inside the files."
 
+## The official words
+| They say | It means |
+| **Metadata service** | Knows which pieces make which file |
+| **Long polling, push notification** | How the other devices hear of a change |
+| **Cursor** | "Give me what changed since this" |
+| **Strong consistency** | The list of files must be right at once |
+| **Cold storage** | Old versions at the cheap place |
+
 !! Two kinds of data: huge blocks in the object storage, small exact facts in SQL.
 !! I cut the database by folder, so that a change is one transaction on one shard.
 !! One diary for each folder, one bookmark for each device. So sharing with 1,000 people costs one write.

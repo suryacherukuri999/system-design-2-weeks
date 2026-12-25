@@ -28,14 +28,14 @@ href DNS, name to number=dns.html | IP, find the machine=addresses.html | TCP, o
 ::plan Today's timetable
 read | day-2 | This plan and questions about yesterday | 11 | first
 read | addresses | Addresses and ports: the machine and the program | 14
-read | tcp-udp | TCP and UDP: careful or quick | 13 | first
+read | tcp-udp | TCP and UDP: careful or quick | 14 | first
 break | | Stand up, drink some water | 5
-read | dns | DNS: from a name to a number | 13 | first
-read | http | HTTP: asking and answering | 15 | first
+read | dns | DNS: from a name to a number | 14 | first
+read | http | HTTP: asking and answering | 16 | first
 read | https | HTTPS: nobody can listen | 14
 break | | A short walk through the flat | 5
 read | load-balancer | The load balancer: sharing the visitors | 14 | first
-read | cdn | CDN: a copy in a city near you | 14 | first
+read | cdn | CDN: a copy in a city near you | 15 | first
 break | | Stand up again | 5
 do | try-enter | Your turn: "What happens when you press Enter?" | 20 | first
 read | solve-enter | The answer: in one minute, and in ten | 14 | first

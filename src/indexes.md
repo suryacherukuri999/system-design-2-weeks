@@ -125,6 +125,11 @@ cols: | Whole table | With index
 {good} In the interview, say | "This is slow, because it reads everything" | "Each question here has its index"
 ::
 
+## The official words
+| They say | It means |
+| **Composite index, leftmost prefix** | Over several columns. It helps from the left only |
+| **Selectivity** | How few rows a value leaves. Few is good |
+
 !! An index is a wide, flat tree. Any row out of a billion is about four pages away.
 !! For "the newest photos of one user" I take an index on (user, time): first the column with equals, then the one for sorting.
 !! Each index makes reading quicker and writing slower, so I add them only for real questions.

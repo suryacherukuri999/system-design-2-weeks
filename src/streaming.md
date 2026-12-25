@@ -123,6 +123,13 @@ cols: The number | The question
 {warm} Errors | Which pieces did not come?
 ::
 
+## The official words
+| They say | It means |
+| **Manifest (playlist)** | The list of all pieces and qualities |
+| **ABR (adaptive bitrate)** | The player changes the quality to fit your network |
+| **Rebuffering** | It stops to load |
+| **DRM** | Films are locked, and the key comes from a licence server |
+
 !! The player chooses the size of each piece by itself. It measures how quickly the last one came.
 !! Pieces and lists are normal files over HTTP. So the CDN sends nearly all of the traffic.
 !! For live, the length of a piece decides how late the picture is.

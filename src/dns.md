@@ -105,6 +105,13 @@ lane DNS with TTL 5 min :: 0-5 for up to 5 minutes, some people still go to the 
 
 So the rule is: **DNS chooses the region, the load balancer chooses the server.**
 
+## The official words
+| They say | It means |
+| **Authoritative server** | It holds the true entries of a name |
+| **A, AAAA, CNAME, MX** | Address, long address, other name, mail machine |
+| **GeoDNS** | Each user gets a near address |
+| **DNS failover** | A dead address is no longer given out |
+
 !! From the phone to the resolver the question is recursive. From the resolver onwards it is iterative.
 !! The TTL is a trade: long is quick and safe when DNS is down, short lets me move quickly.
 !! I use DNS to choose the region, and a load balancer for quick changes inside it, because DNS answers stay in many memories.

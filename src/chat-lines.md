@@ -136,6 +136,13 @@ lane The others :: 0-4 take the phones of server 7:ok
 
 One more thing is different here. With normal requests the load balancer chooses a server at **every request**. Here it chooses only **once**, and then the line stays for hours. So a new server is nearly empty for a long time, and the best rule is "the server with the fewest open lines".
 
+## The official words
+| They say | It means |
+| **WebSocket gateway** | The servers that only hold the open lines |
+| **Session registry** | The list of who hangs on which server |
+| **Pub/sub** | Servers tell each other what came in |
+| **Sticky session** | The line stays with one server |
+
 !! There are two halves: the open line between phone and server, and finding the server that holds the line.
 !! Chat servers only hold lines. A list in Redis says who is on which server, and each server gives a sign of life.
 !! After a crash the phones wait a random time before they come back, so that one dead server does not pull down the next one.

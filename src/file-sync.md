@@ -110,6 +110,13 @@ Is it still in a list? +> Keep it: yes
 
 A job at night does this checking, slowly and carefully. A block too many costs some cents. A block too few is a lost file.
 
+## The official words
+| They say | It means |
+| **Chunking** | Cutting a file into pieces |
+| **Content addressed storage** | The fingerprint of a piece is its name |
+| **Conflict copy** | Two changed it at once, so both are kept |
+| **Garbage collection** | Taking away pieces nobody needs |
+
 !! I cut files into blocks and name each block by its content. So only changed blocks travel, and the same content is stored once.
 !! First the blocks, then the list of the blocks. So there is never a file with a hole.
 !! If two people changed the same version, both files stay, and a person decides.

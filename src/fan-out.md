@@ -119,6 +119,11 @@ cols: Where | How
 
 You will meet the first one tomorrow, and the other two on day 8.
 
+## The official words
+| They say | It means |
+| **Hybrid** | Push for most, pull for the famous |
+| **Write amplification** | One post becomes very many writes |
+
 !! Feeds are read far more often than written. So for normal people I do the work when they write, and for famous people when somebody reads.
 !! The list holds only post numbers. Deleted posts are skipped when the list is shown.
 !! Fan-out runs in the background in packages of 1,000, and doing a package twice changes nothing.

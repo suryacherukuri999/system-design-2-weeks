@@ -137,6 +137,11 @@ cols: Question | Agreement needed?
 
 > tip: What to say|"The leader is chosen with etcd or ZooKeeper. They need a majority, so with three machines one may die, and there are never two leaders." That is enough for most interviews.
 
+## The official words
+| They say | It means |
+| **R + W > N** | Those who read and those who wrote share at least one copy |
+| **Split brain** | Two who both think they lead |
+
 !! With W + R larger than N, each read meets the newest write. My usual choice is N = 3, W = 2, R = 2.
 !! A majority exists only once, so there are never two leaders. Three machines survive one failure, five survive two.
 !! I do not build voting myself. I use etcd or ZooKeeper, with a lease that ends by itself.

@@ -179,6 +179,12 @@ cols: | Geohash | Quadtree | Hexagons (H3)
 
 A good sentence for the interview: "I begin with geohash, because it needs no new system. If the crowded cities become a problem, I go to a quadtree."
 
+## The official words
+| They say | It means |
+| **Adaptive grid** | Small squares only where much is going on |
+| **R tree** | Boxes around things, like in PostGIS |
+| **S2, H3** | The map in cells, from Google and from Uber |
+
 !! A quadtree cuts a box into four only when it is too full. So the city gets small boxes and the desert one large one.
 !! A search throws away whole branches that do not touch my area.
 !! 100 million places need about 2.4 GB. So each server holds the whole tree in memory, and I run several copies.

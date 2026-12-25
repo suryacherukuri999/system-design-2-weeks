@@ -119,6 +119,12 @@ cols: | Good | Not good
 {plain} Cost | Slow to work out | Already quick
 ::
 
+## The official words
+| They say | It means |
+| **Hit ratio** | Hits out of all questions |
+| **Cache aside, read through** | The app fills the cache, or the cache does it itself |
+| **TTL (time to live)** | How long a copy may be used |
+
 !! I use cache aside: look into the cache, on a miss read the database and fill the cache with a lifetime.
 !! The hit rate counts. From 95% to 99% means five times less work for the database.
 !! I do not cache things where an old value hurts, such as a balance right before a payment.

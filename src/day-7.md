@@ -28,7 +28,7 @@ read | kafka | Kafka: a log that everybody can read | 12
 break | | Stand up, drink some water | 5
 read | exactly-once | Exactly once, and the outbox | 12 | first
 read | retries-breakers | Retries and circuit breakers: when a call fails | 14 | first
-read | batch-stream | Batch and stream | 10
+read | batch-stream | Batch and stream | 11
 read | services | Microservices, or one program? | 12
 break | | A short walk through the flat | 5
 do | try-notifications | Your turn: design a notification service | 35 | first
